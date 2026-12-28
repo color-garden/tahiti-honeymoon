@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://color-garden.github.io/tahiti-honeymoon/sitemap.xml
